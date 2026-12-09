@@ -306,6 +306,9 @@
       background-clip: text;
     }
     .hero-stat .label { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+    .hero-stat .num { white-space: nowrap; }
+    .hero-proof-note { font-size: 0.72rem; color: var(--muted); opacity: 0.75; margin-top: 0.75rem; }
+    .hero-ctas { flex-wrap: wrap; }
     .hero-divider { width: 1px; height: 36px; background: var(--border); }
 
     @media (max-width: 900px) {
@@ -727,12 +730,11 @@
     </span>
   </a>
   <ul class="nav-links">
+    <li><a href="#shop-floor">Our Shop</a></li>
     <li><a href="#modules">Platform</a></li>
     <li><a href="#ai">Pulse AI</a></li>
-    <li><a href="#problem">The Problem</a></li>
-    <li><a href="#transformation">Before &amp; After</a></li>
+    <li><a href="#faq">FAQ</a></li>
     <li><a href="/blog">Blog</a></li>
-    <li><a href="investors.html">Investors</a></li>
   </ul>
   <div class="nav-actions">
     <a href="#contact" class="btn btn-primary">Request a Demo</a>
@@ -858,471 +860,42 @@
       </div>
       <div class="hero-badge fade-up">
         <span class="badge-dot"></span>
-        AI-Powered · Data-Driven · 8 Modules
+        Built by print shop owners · Live in our own shop
       </div>
       <h1 class="fade-up">
         <span class="h1-kicker">AI print shop automation software</span>
-        No Mess in the<br />
-        Printing House.<br />
-        <span class="gradient-text">Know Your Numbers.</span>
+        Run your print shop<br />
+        without the chaos.<br />
+        <span class="gradient-text">Know your numbers.</span>
       </h1>
       <p class="hero-sub fade-up">
-        AI-powered print shop management software for small and mid-size print shops. See every job, press and sheet in real time. Cut production waste, raise throughput, and run your shop on facts, not guesses.
+        Quotes, artwork proofs, production, staff and supplies in one system, built for small and mid-size print shops. We built Pulse inside our own $9M print shop in Los Angeles, and it runs every job there today.
       </p>
       <div class="hero-ctas fade-up">
         <a href="#contact" class="btn btn-primary btn-primary-lg">Request a Demo</a>
+        <a href="#shop-floor" class="btn btn-ghost btn-primary-lg">See it on our shop floor</a>
       </div>
       <div class="hero-stats fade-up">
         <div class="hero-stat">
-          <div class="num count" data-to="30" data-prefix="−" data-suffix="%">−30%</div>
-          <div class="label">Production Waste</div>
+          <div class="num">3d → 4h</div>
+          <div class="label">Artwork approvals</div>
         </div>
         <div class="hero-divider"></div>
         <div class="hero-stat">
-          <div class="num count" data-to="25" data-prefix="+" data-suffix="%">+25%</div>
-          <div class="label">Throughput</div>
+          <div class="num">18% → &lt;4%</div>
+          <div class="label">Production rework</div>
         </div>
         <div class="hero-divider"></div>
         <div class="hero-stat">
-          <div class="num count" data-to="100" data-suffix="%">100%</div>
-          <div class="label">Job Visibility</div>
+          <div class="num count" data-to="80" data-prefix="−" data-suffix="%">−80%</div>
+          <div class="label">Customer status calls</div>
         </div>
       </div>
+      <p class="hero-proof-note fade-up">Measured at Bazaar Printing, Los Angeles, since switching to Pulse.</p>
     </div>
 
   </div>
 </section>
-
-<!-- ── MODULES ── -->
-<section id="modules" style="background: var(--bg); padding: 4rem 5%;">
-  <div class="modules-grid">
-
-    <!-- 01 CRM -->
-    <div class="mc fade-up" data-href="https://bazar-crm-eta.vercel.app/leads" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="crm-operator.jpg" alt="Print shop CRM: operator with headset talking to a client" width="900" height="529" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <circle cx="9" cy="7" r="3.5" stroke="#7b93ff" stroke-width="1.7"/>
-            <path d="M2 20c0-3.5 3.1-6 7-6s7 2.5 7 6" stroke="#7b93ff" stroke-width="1.7" stroke-linecap="round"/>
-            <path d="M17 11l2 2 4-4" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num">01</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">Pulse CRM</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="crm">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Every client, quote, and order, tracked. Send estimates, follow up automatically, close more jobs.</p>
-      <ul class="mc-list">
-        <li>Quote &amp; Estimate Builder</li>
-        <li>Lead Pipeline</li>
-        <li>Client History</li>
-        <li>Auto Follow-ups</li>
-      </ul>
-    </div>
-
-    <!-- 02 Workflow -->
-    <div class="mc fade-up" data-href="https://workflow-rho-one.vercel.app/settings/integrations" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="design-manager.jpg" onerror="this.src='https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=85'" alt="Workflow - color swatches and artwork" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <path d="M3 18L13 8l3.5 3.5L6.5 21.5H3V18z" stroke="#7b93ff" stroke-width="1.7" stroke-linejoin="round"/>
-            <path d="M11 10l3.5 3.5" stroke="#7b93ff" stroke-width="1.7"/>
-            <circle cx="19" cy="5" r="2.2" stroke="#22d3ee" stroke-width="1.7"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num">02</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">Workflow</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="workflow">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Brief to approved artwork in one thread. File versions, designer tasks, client proofs. No email chains.</p>
-      <ul class="mc-list">
-        <li>File Version Control</li>
-        <li>Client Proof Approval</li>
-        <li>Designer Assignment</li>
-        <li>Artwork Library</li>
-      </ul>
-    </div>
-
-    <!-- 03 Production -->
-    <div class="mc fade-up" data-href="https://pulse-jade-five.vercel.app/pages/dashboard.html" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="operator-printing-press.jpg" alt="Operator working on large format printing press" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <rect x="3" y="9" width="18" height="10" rx="2" stroke="#7b93ff" stroke-width="1.7"/>
-            <path d="M7 9V6h10v3" stroke="#7b93ff" stroke-width="1.7" stroke-linejoin="round"/>
-            <rect x="7" y="14" width="7" height="3" rx="1" stroke="#22d3ee" stroke-width="1.4"/>
-            <circle cx="18" cy="14" r="1.3" fill="#22d3ee"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num">03</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">Pulse Production</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="production">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Real-time production board. Job tickets flow from approved artwork straight to the press queue.</p>
-      <ul class="mc-list">
-        <li>Auto Job Ticket Creation</li>
-        <li>Press Scheduling</li>
-        <li>Live Status Board</li>
-        <li>Deadline Alerts</li>
-      </ul>
-    </div>
-
-    <!-- 04 Employee Management -->
-    <div class="mc fade-up" data-href="https://hr-one-beta.vercel.app/admin/dashboard" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="hr-team.jpg" onerror="this.src='https://images.unsplash.com/photo-1612831455359-970e23a1e4e9?w=800&q=85'" alt="HR team management" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <circle cx="8" cy="7" r="3" stroke="#7b93ff" stroke-width="1.7"/>
-            <circle cx="16" cy="7" r="3" stroke="#22d3ee" stroke-width="1.7"/>
-            <path d="M2 20c0-3 2.7-5 6-5s6 2 6 5" stroke="#7b93ff" stroke-width="1.7" stroke-linecap="round"/>
-            <path d="M16 15c2.5 0 4.5 1.8 4.5 4.5" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num">04</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">Pulse HR</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="hr">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Shifts, time-off, onboarding, all in one place. No more spreadsheets. No more guessing who's in.</p>
-      <ul class="mc-list">
-        <li>Shift Scheduling</li>
-        <li>Time &amp; Attendance</li>
-        <li>Time-Off Requests</li>
-        <li>Staff Onboarding</li>
-      </ul>
-    </div>
-
-    <!-- 05 Broker Websites -->
-    <div class="mc fade-up mc-highlight" data-href="https://www.bazaarprinting.com" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="broker-storefront.jpg" alt="Broker printing website storefront" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <circle cx="12" cy="12" r="9" stroke="#22d3ee" stroke-width="1.7"/>
-            <path d="M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
-            <path d="M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
-            <path d="M3 12h18" stroke="#22d3ee" stroke-width="1.4"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num">05</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">Broker Websites</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="broker">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">White-label storefronts for print brokers. They sell under their brand while you handle production.</p>
-      <ul class="mc-list">
-        <li>White-Label Ready</li>
-        <li>Custom Domain</li>
-        <li>Automated Quoting</li>
-        <li>Broker Dashboard</li>
-      </ul>
-    </div>
-
-    <!-- 06 SupplyHUB -->
-    <div class="mc fade-up mc-supply" data-href="https://supply-hub-omega.vercel.app/login" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="supply-hub.jpg" onerror="this.src='https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=85'" alt="Supply stock and inventory management" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <rect x="2" y="7" width="20" height="14" rx="2" stroke="#22d3ee" stroke-width="1.7"/>
-            <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="#22d3ee" stroke-width="1.7" stroke-linejoin="round"/>
-            <path d="M12 12v4M10 14h4" stroke="#7b93ff" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num" style="color:var(--cyan);">06</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">SupplyHUB</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="supplyhub">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Continuous automated supply stream. Track stock levels, consumption, and reorder points with zero manual effort.</p>
-      <ul class="mc-list">
-        <li>Stock &amp; Inventory Tracking</li>
-        <li>Consumption Monitoring</li>
-        <li>Auto Reorder Triggers</li>
-        <li>Supply Cost Reports</li>
-      </ul>
-    </div>
-
-    <!-- 07 VendorHUB -->
-    <div class="mc fade-up mc-supply" data-href="https://vendors-azure.vercel.app/" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="vendor-hub.jpg" onerror="this.src='https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=85'" alt="Vendor network and procurement management" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <circle cx="12" cy="8" r="3" stroke="#22d3ee" stroke-width="1.7"/>
-            <circle cx="4" cy="17" r="2.5" stroke="#7b93ff" stroke-width="1.7"/>
-            <circle cx="20" cy="17" r="2.5" stroke="#7b93ff" stroke-width="1.7"/>
-            <path d="M12 11v3M12 14l-8 3M12 14l8 3" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num" style="color:var(--cyan);">07</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">VendorHUB</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="vendorhub">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Manage your entire vendor network in one place. Send RFQs, compare prices, and approve orders, fast and fully automated.</p>
-      <ul class="mc-list">
-        <li>Vendor Network Management</li>
-        <li>RFQ &amp; Price Requests</li>
-        <li>Product Claims Automation</li>
-        <li>Spend Analytics</li>
-      </ul>
-    </div>
-
-    <!-- 08 White-Label Website -->
-    <div class="mc fade-up mc-highlight" data-href="https://www.pixelpressprint.com/" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
-      <div class="mc-photo">
-        <img loading="lazy" decoding="async" src="whitelabel-website.jpg" onerror="this.src='https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=85'" alt="White-label print shop website" />
-        <div class="mc-photo-overlay"></div>
-        <div class="mc-photo-icon">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <rect x="2" y="3" width="20" height="14" rx="2" stroke="#22d3ee" stroke-width="1.7"/>
-            <path d="M8 21h8M12 17v4" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round"/>
-            <path d="M6 7h4M6 10h8M6 13h5" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/>
-          </svg>
-        </div>
-      </div>
-      <div class="mc-num" style="color:var(--cyan);">08</div>
-      <div class="mc-title-row">
-        <h3 class="mc-title">White-Label Website</h3>
-        <div class="mc-title-actions">
-          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
-            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
-            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="mc-creds" data-creds="whitelabel">
-        <div class="mc-creds-shown"></div>
-      </div>
-      <p class="mc-desc">Your print shop's own branded online storefront. Customers order, get instant quotes, and track jobs, all under your brand, powered by Pulse.</p>
-      <ul class="mc-list">
-        <li>Branded Online Storefront</li>
-        <li>Instant Online Quoting</li>
-        <li>Online Order Management</li>
-        <li>Customer Job Tracking</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-<style>
-  .modules-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-  }
-  .mc {
-    background: var(--bg3); border: 1px solid var(--border);
-    border-radius: 16px; padding: 1.75rem 1.5rem;
-    display: flex; flex-direction: column; gap: 0;
-    position: relative; overflow: hidden;
-    transition: border-color 0.25s, transform 0.25s;
-    text-decoration: none; color: inherit; cursor: pointer;
-  }
-  .mc.fade-up { transition: opacity 0.6s ease, transform 0.6s ease, border-color 0.25s; }
-  .mc::before {
-    content:''; position:absolute; top:0; left:0; right:0; height:2px;
-    background: linear-gradient(90deg, var(--blue), var(--cyan));
-    opacity:0; transition: opacity 0.25s;
-  }
-  .mc:hover { border-color: rgba(79,110,247,0.4); transform: translateY(-4px); }
-  .mc:hover::before { opacity: 1; }
-  .mc-highlight { border-color: rgba(34,211,238,0.25); }
-  .mc-highlight::before { opacity: 0.5; }
-  .mc-num {
-    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--blue-light); margin-bottom: 1rem;
-  }
-  .mc-photo {
-    width: calc(100% + 3rem); margin: -1.75rem -1.5rem 1.25rem;
-    height: 200px; border-radius: 14px 14px 0 0; overflow: hidden;
-    position: relative; flex-shrink: 0;
-  }
-  .mc-photo img {
-    width: 100%; height: 100%; object-fit: cover;
-    display: block; transition: transform 0.5s ease;
-    filter: brightness(0.85);
-  }
-  .mc:hover .mc-photo img { transform: scale(1.06); filter: brightness(0.95); }
-  .mc-photo-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg, transparent 50%, rgba(6,6,14,0.75) 100%);
-  }
-  .mc-highlight .mc-photo-overlay {
-    background: linear-gradient(180deg, transparent 50%, rgba(6,6,14,0.75) 100%);
-  }
-  .mc-photo-icon {
-    position: absolute; bottom: 12px; left: 14px;
-    width: 40px; height: 40px; border-radius: 10px;
-    background: var(--blue);
-    border: 1px solid rgba(255,255,255,0.25);
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 16px rgba(79,110,247,0.45);
-  }
-  .mc-title-row {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 0.5rem; margin-bottom: 0.45rem;
-  }
-  .mc-title { font-size: 1rem; font-weight: 800; letter-spacing: -0.01em; margin: 0; }
-  .mc-title-actions {
-    display: flex; align-items: center; gap: 0.4rem; flex-shrink: 0;
-  }
-  .mc-eye {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 28px; height: 28px; padding: 0;
-    border-radius: 7px; cursor: pointer;
-    color: var(--blue-light);
-    background: rgba(79,110,247,0.12);
-    border: 1px solid rgba(79,110,247,0.28);
-    transition: color 0.2s, background 0.2s, border-color 0.2s;
-  }
-  .mc-eye svg { display: none; }
-  .mc-eye .eye-open { display: block; }
-  .mc.creds-open .mc-eye .eye-open { display: none; }
-  .mc.creds-open .mc-eye .eye-off { display: block; }
-  .mc-eye:hover,
-  .mc.creds-open .mc-eye {
-    color: var(--cyan);
-    background: rgba(34,211,238,0.12);
-    border-color: rgba(34,211,238,0.35);
-  }
-  .mc-poc {
-    flex-shrink: 0;
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
-    color: var(--cyan);
-    background: rgba(34,211,238,0.1);
-    border: 1px solid rgba(34,211,238,0.25);
-    border-radius: 6px;
-    padding: 0.15rem 0.45rem;
-    line-height: 1.2;
-  }
-  .mc-creds {
-    display: none;
-    margin-bottom: 0.75rem;
-    padding: 0.55rem 0.65rem;
-    border-radius: 8px;
-    background: rgba(255,255,255,0.03);
-    border: 1px solid rgba(255,255,255,0.07);
-    font-size: 0.68rem;
-    line-height: 1.45;
-  }
-  .mc.creds-open .mc-creds { display: block; }
-  .mc-creds-shown {
-    display: flex; flex-direction: column; gap: 0.25rem;
-    color: var(--text);
-    word-break: break-all;
-  }
-  .mc-creds-shown span {
-    display: inline-block;
-    min-width: 4.2rem;
-    color: var(--muted);
-    font-weight: 600;
-    margin-right: 0.35rem;
-  }
-  .mc-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem; flex: 1; }
-  .mc-list { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; }
-  .mc-list li {
-    font-size: 0.75rem; color: var(--muted); font-weight: 500;
-    padding-left: 1rem; position: relative;
-  }
-  .mc-list li::before {
-    content: '→'; position: absolute; left: 0;
-    color: var(--blue-light); font-size: 0.7rem;
-  }
-  .mc-highlight .mc-list li::before { color: var(--cyan); }
-
-  .mc-supply { border-color: rgba(34,211,238,0.2); }
-  .mc-supply::before { opacity: 0.5; background: linear-gradient(90deg, var(--cyan), var(--blue)); }
-
-  @media (max-width: 1300px) {
-    .modules-grid { grid-template-columns: repeat(3, 1fr); }
-  }
-  @media (max-width: 700px) {
-    .modules-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 460px) {
-    .modules-grid { grid-template-columns: 1fr; }
-  }
-</style>
 
 <!-- ── LIVE ON THE SHOP FLOOR ── -->
 <section id="shop-floor" style="background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%); padding: 6rem 5%; position: relative; overflow: hidden;">
@@ -1332,6 +905,7 @@
       <span class="section-label"><span class="sf-live-dot"></span>Live on the shop floor</span>
       <h2>Not a demo. <span class="gradient-text">Running every job at Bazaar Printing.</span></h2>
       <p class="section-sub">A Pulse terminal sits on every press, cutter and packaging line. Operators scan the job ticket, follow AI process tips and log every step, so the office sees the floor in real time.</p>
+      <p class="sf-founders">Built by Hayk Zohrabyan and Davit Zargaryan, who run Bazaar Printing. Every feature was tested on real orders, presses and operators before it reached you.</p>
     </div>
   </div>
 
@@ -1500,6 +1074,572 @@
     .sf-lb-nav { position: absolute; bottom: 20px; }
     .sf-lb-prev { left: calc(50% - 60px); }
     .sf-lb-next { right: calc(50% - 60px); }
+  }
+</style>
+
+<!-- ── PROBLEM + FORM ── -->
+<section id="problem" style="background: var(--bg2); padding: 6rem 5%;">
+
+  <!-- Full-width heading -->
+  <div style="max-width:1200px; margin:0 auto 2.5rem;">
+    <span class="section-label">The Problem</span>
+    <h2 style="margin-bottom: 0.5rem;">Sound familiar?</h2>
+    <p class="section-sub">Most print shops run on spreadsheets, phone calls, and hope. Pulse fixes that.</p>
+  </div>
+
+  <div class="pf-layout">
+
+    <!-- LEFT: Problems 2x3 -->
+    <div class="pf-left">
+      <div class="pf-grid">
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><rect x="4" y="2" width="14" height="18" rx="2" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 7h6M8 11h6M8 15h4" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <h3>Lost job tickets</h3>
+          <p>Jobs fall through the cracks. Nobody knows where a file is or who approved the proof.</p>
+        </div>
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="11" cy="11" r="8" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 14s1-2 3-2 3 2 3 2" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/><circle cx="8.5" cy="9.5" r="1" fill="#7b93ff"/><circle cx="13.5" cy="9.5" r="1" fill="#7b93ff"/></svg>
+          <h3>Designer chaos</h3>
+          <p>Artwork across emails, Dropbox, and sticky notes. No audit trail on revisions.</p>
+        </div>
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><path d="M4 4h4l2 5-2.5 1.5A11 11 0 0011 14l1.5-2.5L18 14v4a1 1 0 01-1 1C8 19 3 14 3 5a1 1 0 011-1z" stroke="#7b93ff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <h3>No customer history</h3>
+          <p>A client calls back. No one knows what they ordered or what they were quoted.</p>
+        </div>
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="8" cy="7" r="3" stroke="#7b93ff" stroke-width="1.6"/><circle cx="14" cy="7" r="3" stroke="#22d3ee" stroke-width="1.6"/><path d="M2 19c0-3 2.7-5 6-5s6 2 6 5" stroke="#7b93ff" stroke-width="1.6" stroke-linecap="round"/><path d="M14 14c2.5 0 4 1.5 4 4" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <h3>HR done in Excel</h3>
+          <p>Shifts, time off, onboarding: all manual. One resignation away from losing everything.</p>
+        </div>
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="11" cy="11" r="8" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 11c0-2.5 1.5-4 3-4M14 11c0 2.5-1.5 4-3 4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/><path d="M7 11h8" stroke="#7b93ff" stroke-width="1.4"/></svg>
+          <h3>No broker storefront</h3>
+          <p>Resellers hand-write quotes. No branded presence, no automation, no professional look.</p>
+        </div>
+        <div class="pf-card fade-up">
+          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><rect x="2" y="6" width="8" height="6" rx="1.5" stroke="#7b93ff" stroke-width="1.6"/><rect x="12" y="10" width="8" height="6" rx="1.5" stroke="#22d3ee" stroke-width="1.6"/><path d="M10 9h2M10 13h2" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <h3>Five tools, zero sync</h3>
+          <p>Your team switches apps all day. Data is duplicated, stale, or simply missing.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="pf-right fade-up" id="contact" style="scroll-margin-top: 90px;">
+      <div class="pf-form-box">
+        <span class="section-label" style="display:block; margin-bottom:0.5rem;">Get Started</span>
+        <h2 style="font-size:1.75rem; margin-bottom:0.5rem;">See Pulse in action.</h2>
+        <p style="color:var(--muted); font-size:0.88rem; margin-bottom:1.5rem;">Tell us about your print shop and we'll show you exactly how Pulse transforms your workflow, live, in 30 minutes.</p>
+        <form class="demo-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <input class="form-input" type="text" name="name" placeholder="Your name" required />
+            <input class="form-input" type="email" name="email" placeholder="Work email" required />
+          </div>
+          <div class="form-row">
+            <input class="form-input" type="text" name="shop" placeholder="Print shop name" required />
+            <input class="form-input" type="tel" name="phone" placeholder="Phone number" required />
+          </div>
+          <select class="form-select" name="employees" required>
+            <option value="" disabled selected>How many employees?</option>
+            <option>1–5 employees</option>
+            <option>6–20 employees</option>
+            <option>21–50 employees</option>
+            <option>50+ employees</option>
+          </select>
+          <select class="form-select" name="module" required>
+            <option value="" disabled selected>What's your biggest headache right now?</option>
+            <option value="Quotes take too long (CRM)">Quotes take too long</option>
+            <option value="Artwork approvals drag on (Workflow)">Artwork approvals drag on</option>
+            <option value="Can't see where jobs are (Production)">I can't see where jobs are</option>
+            <option value="Staff scheduling (HR)">Staff scheduling and time tracking</option>
+            <option value="Running out of supplies (SupplyHUB)">Running out of paper and supplies</option>
+            <option value="Vendor pricing (VendorHUB)">Getting good prices from vendors</option>
+            <option value="Online ordering (White-Label Website / Broker)">No online ordering for my customers or brokers</option>
+            <option value="All of it (full platform)">All of the above</option>
+          </select>
+          <button type="submit" class="btn-submit">Request My Free Demo →</button>
+          <p class="form-note">No commitment. We respond within one business day.</p>
+          <p id="form-error" class="form-note" style="display:none; color:#f87171;"></p>
+        </form>
+        <div id="form-success" style="display:none; padding:1.25rem; background: rgba(34,211,238,0.08); border: 1px solid rgba(34,211,238,0.25); border-radius:12px; color:var(--cyan); font-weight:600; margin-top:1rem; text-align:center;">
+          ✓ Request received! We'll be in touch within one business day.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .pf-layout {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 4rem;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .pf-left { padding-top: 0; }
+  .pf-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .pf-card {
+    background: var(--bg3); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.25rem;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .pf-card:hover { border-color: rgba(79,110,247,0.35); transform: translateY(-2px); }
+  .pf-card svg { margin-bottom: 0.65rem; }
+  .pf-card h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.35rem; }
+  .pf-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+  .pf-form-box {
+    background: var(--bg3); border: 1px solid rgba(79,110,247,0.2);
+    border-radius: 18px; padding: 2rem;
+    position: sticky; top: 90px;
+  }
+  .pf-right { align-self: start; margin-top: 0; }
+  @media (max-width: 1000px) {
+    .pf-layout { grid-template-columns: 1fr; }
+    .pf-form-box { position: static; }
+  }
+  @media (max-width: 600px) {
+    .pf-grid { grid-template-columns: 1fr; }
+  }
+</style>
+
+
+
+<!-- ── MODULES ── -->
+<section id="modules" style="background: var(--bg); padding: 4rem 5%;">
+  <div class="modules-grid">
+
+    <!-- 01 CRM -->
+    <div class="mc fade-up" data-href="https://bazar-crm-eta.vercel.app/leads" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="crm-operator.jpg" alt="Print shop CRM: operator with headset talking to a client" width="900" height="529" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <circle cx="9" cy="7" r="3.5" stroke="#7b93ff" stroke-width="1.7"/>
+            <path d="M2 20c0-3.5 3.1-6 7-6s7 2.5 7 6" stroke="#7b93ff" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M17 11l2 2 4-4" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num">01</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">Pulse CRM</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="crm">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Send quotes in minutes, not hours. Every client, quote and order in one place, with automatic follow-ups so no job slips away.</p>
+      <ul class="mc-list">
+        <li>Quote &amp; Estimate Builder</li>
+        <li>Lead Pipeline</li>
+        <li>Client History</li>
+        <li>Auto Follow-ups</li>
+      </ul>
+    </div>
+
+    <!-- 02 Workflow -->
+    <div class="mc fade-up" data-href="https://workflow-rho-one.vercel.app/settings/integrations" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="design-manager.jpg" onerror="this.src='https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=85'" alt="Workflow - color swatches and artwork" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <path d="M3 18L13 8l3.5 3.5L6.5 21.5H3V18z" stroke="#7b93ff" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M11 10l3.5 3.5" stroke="#7b93ff" stroke-width="1.7"/>
+            <circle cx="19" cy="5" r="2.2" stroke="#22d3ee" stroke-width="1.7"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num">02</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">Workflow</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="workflow">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Get artwork approved without the email chains. Briefs, file versions, designer tasks and client proofs in one thread.</p>
+      <ul class="mc-list">
+        <li>File Version Control</li>
+        <li>Client Proof Approval</li>
+        <li>Designer Assignment</li>
+        <li>Artwork Library</li>
+      </ul>
+    </div>
+
+    <!-- 03 Production -->
+    <div class="mc fade-up" data-href="https://pulse-jade-five.vercel.app/pages/dashboard.html" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="operator-printing-press.jpg" alt="Operator working on large format printing press" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <rect x="3" y="9" width="18" height="10" rx="2" stroke="#7b93ff" stroke-width="1.7"/>
+            <path d="M7 9V6h10v3" stroke="#7b93ff" stroke-width="1.7" stroke-linejoin="round"/>
+            <rect x="7" y="14" width="7" height="3" rx="1" stroke="#22d3ee" stroke-width="1.4"/>
+            <circle cx="18" cy="14" r="1.3" fill="#22d3ee"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num">03</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">Pulse Production</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="production">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Know where every job is, right now. Approved artwork becomes a job ticket and goes straight to the press queue.</p>
+      <ul class="mc-list">
+        <li>Auto Job Ticket Creation</li>
+        <li>Press Scheduling</li>
+        <li>Live Status Board</li>
+        <li>Deadline Alerts</li>
+      </ul>
+    </div>
+
+    <!-- 04 Employee Management -->
+    <div class="mc fade-up" data-href="https://hr-one-beta.vercel.app/admin/dashboard" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="hr-team.jpg" onerror="this.src='https://images.unsplash.com/photo-1612831455359-970e23a1e4e9?w=800&q=85'" alt="HR team management" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <circle cx="8" cy="7" r="3" stroke="#7b93ff" stroke-width="1.7"/>
+            <circle cx="16" cy="7" r="3" stroke="#22d3ee" stroke-width="1.7"/>
+            <path d="M2 20c0-3 2.7-5 6-5s6 2 6 5" stroke="#7b93ff" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M16 15c2.5 0 4.5 1.8 4.5 4.5" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num">04</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">Pulse HR</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="hr">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Know who's on the floor today. Shifts, clock-ins, time off and onboarding in one place, not in a spreadsheet.</p>
+      <ul class="mc-list">
+        <li>Shift Scheduling</li>
+        <li>Time &amp; Attendance</li>
+        <li>Time-Off Requests</li>
+        <li>Staff Onboarding</li>
+      </ul>
+    </div>
+
+    <!-- 05 Broker Websites -->
+    <div class="mc fade-up mc-highlight" data-href="https://www.bazaarprinting.com" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="broker-storefront.jpg" alt="Broker printing website storefront" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <circle cx="12" cy="12" r="9" stroke="#22d3ee" stroke-width="1.7"/>
+            <path d="M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M3 12h18" stroke="#22d3ee" stroke-width="1.4"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num">05</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">Broker Websites</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="broker">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">For resellers who sell your work. Give each broker their own branded store; their orders land in your production queue.</p>
+      <ul class="mc-list">
+        <li>White-Label Ready</li>
+        <li>Custom Domain</li>
+        <li>Automated Quoting</li>
+        <li>Broker Dashboard</li>
+      </ul>
+    </div>
+
+    <!-- 06 SupplyHUB -->
+    <div class="mc fade-up mc-supply" data-href="https://supply-hub-omega.vercel.app/login" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="supply-hub.jpg" onerror="this.src='https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=85'" alt="Supply stock and inventory management" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <rect x="2" y="7" width="20" height="14" rx="2" stroke="#22d3ee" stroke-width="1.7"/>
+            <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="#22d3ee" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M12 12v4M10 14h4" stroke="#7b93ff" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num" style="color:var(--cyan);">06</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">SupplyHUB</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="supplyhub">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Never run out of paper or ink mid-job. See stock levels, track what each job uses, and reorder before you run low.</p>
+      <ul class="mc-list">
+        <li>Stock &amp; Inventory Tracking</li>
+        <li>Consumption Monitoring</li>
+        <li>Auto Reorder Triggers</li>
+        <li>Supply Cost Reports</li>
+      </ul>
+    </div>
+
+    <!-- 07 VendorHUB -->
+    <div class="mc fade-up mc-supply" data-href="https://vendors-azure.vercel.app/" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="vendor-hub.jpg" onerror="this.src='https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=85'" alt="Vendor network and procurement management" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <circle cx="12" cy="8" r="3" stroke="#22d3ee" stroke-width="1.7"/>
+            <circle cx="4" cy="17" r="2.5" stroke="#7b93ff" stroke-width="1.7"/>
+            <circle cx="20" cy="17" r="2.5" stroke="#7b93ff" stroke-width="1.7"/>
+            <path d="M12 11v3M12 14l-8 3M12 14l8 3" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num" style="color:var(--cyan);">07</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">VendorHUB</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="vendorhub">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Get the best price on every outsourced job. Ask all your vendors for quotes at once, compare side by side, approve in one click.</p>
+      <ul class="mc-list">
+        <li>Vendor Network Management</li>
+        <li>Quote Requests to Vendors</li>
+        <li>Vendor Claims Tracking</li>
+        <li>Spend Analytics</li>
+      </ul>
+    </div>
+
+    <!-- 08 White-Label Website -->
+    <div class="mc fade-up mc-highlight" data-href="https://www.pixelpressprint.com/" role="link" tabindex="0" onclick="openModule(event, this)" onkeydown="if(event.key==='Enter')openModule(event,this)">
+      <div class="mc-photo">
+        <img loading="lazy" decoding="async" src="whitelabel-website.jpg" onerror="this.src='https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=85'" alt="White-label print shop website" />
+        <div class="mc-photo-overlay"></div>
+        <div class="mc-photo-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <rect x="2" y="3" width="20" height="14" rx="2" stroke="#22d3ee" stroke-width="1.7"/>
+            <path d="M8 21h8M12 17v4" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M6 7h4M6 10h8M6 13h5" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="mc-num" style="color:var(--cyan);">08</div>
+      <div class="mc-title-row">
+        <h3 class="mc-title">White-Label Website</h3>
+        <div class="mc-title-actions">
+          <button type="button" class="mc-eye" aria-label="Show login credentials" aria-expanded="false" onclick="toggleCreds(event, this)">
+            <svg class="eye-open" viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" width="16" height="16" hidden><path d="M3 3l18 18M10.6 10.6A3 3 0 0012 15a3 3 0 002.4-4.8M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a18 18 0 01-4.2 4.6M6.1 6.1A18 18 0 002 12s3.5 7 10 7c1.1 0 2.1-.2 3-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mc-creds" data-creds="whitelabel">
+        <div class="mc-creds-shown"></div>
+      </div>
+      <p class="mc-desc">Your own store for your own customers. They get instant prices, order online 24/7 and track their jobs, all under your brand.</p>
+      <ul class="mc-list">
+        <li>Branded Online Storefront</li>
+        <li>Instant Online Quoting</li>
+        <li>Online Order Management</li>
+        <li>Customer Job Tracking</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .modules-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+  .mc {
+    background: var(--bg3); border: 1px solid var(--border);
+    border-radius: 16px; padding: 1.75rem 1.5rem;
+    display: flex; flex-direction: column; gap: 0;
+    position: relative; overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s;
+    text-decoration: none; color: inherit; cursor: pointer;
+  }
+  .mc.fade-up { transition: opacity 0.6s ease, transform 0.6s ease, border-color 0.25s; }
+  .mc::before {
+    content:''; position:absolute; top:0; left:0; right:0; height:2px;
+    background: linear-gradient(90deg, var(--blue), var(--cyan));
+    opacity:0; transition: opacity 0.25s;
+  }
+  .mc:hover { border-color: rgba(79,110,247,0.4); transform: translateY(-4px); }
+  .mc:hover::before { opacity: 1; }
+  .mc-highlight { border-color: rgba(34,211,238,0.25); }
+  .mc-highlight::before { opacity: 0.5; }
+  .mc-num {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--blue-light); margin-bottom: 1rem;
+  }
+  .mc-photo {
+    width: calc(100% + 3rem); margin: -1.75rem -1.5rem 1.25rem;
+    height: 200px; border-radius: 14px 14px 0 0; overflow: hidden;
+    position: relative; flex-shrink: 0;
+  }
+  .mc-photo img {
+    width: 100%; height: 100%; object-fit: cover;
+    display: block; transition: transform 0.5s ease;
+    filter: brightness(0.85);
+  }
+  .mc:hover .mc-photo img { transform: scale(1.06); filter: brightness(0.95); }
+  .mc-photo-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(6,6,14,0.75) 100%);
+  }
+  .mc-highlight .mc-photo-overlay {
+    background: linear-gradient(180deg, transparent 50%, rgba(6,6,14,0.75) 100%);
+  }
+  .mc-photo-icon {
+    position: absolute; bottom: 12px; left: 14px;
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--blue);
+    border: 1px solid rgba(255,255,255,0.25);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 16px rgba(79,110,247,0.45);
+  }
+  .mc-title-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 0.5rem; margin-bottom: 0.45rem;
+  }
+  .mc-title { font-size: 1rem; font-weight: 800; letter-spacing: -0.01em; margin: 0; }
+  .mc-title-actions {
+    display: flex; align-items: center; gap: 0.4rem; flex-shrink: 0;
+  }
+  .mc-eye {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; padding: 0;
+    border-radius: 7px; cursor: pointer;
+    color: var(--blue-light);
+    background: rgba(79,110,247,0.12);
+    border: 1px solid rgba(79,110,247,0.28);
+    transition: color 0.2s, background 0.2s, border-color 0.2s;
+  }
+  .mc-eye svg { display: none; }
+  .mc-eye .eye-open { display: block; }
+  .mc.creds-open .mc-eye .eye-open { display: none; }
+  .mc.creds-open .mc-eye .eye-off { display: block; }
+  .mc-eye:hover,
+  .mc.creds-open .mc-eye {
+    color: var(--cyan);
+    background: rgba(34,211,238,0.12);
+    border-color: rgba(34,211,238,0.35);
+  }
+  .mc-poc {
+    flex-shrink: 0;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+    color: var(--cyan);
+    background: rgba(34,211,238,0.1);
+    border: 1px solid rgba(34,211,238,0.25);
+    border-radius: 6px;
+    padding: 0.15rem 0.45rem;
+    line-height: 1.2;
+  }
+  .mc-creds {
+    display: none;
+    margin-bottom: 0.75rem;
+    padding: 0.55rem 0.65rem;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    font-size: 0.68rem;
+    line-height: 1.45;
+  }
+  .mc.creds-open .mc-creds { display: block; }
+  .mc-creds-shown {
+    display: flex; flex-direction: column; gap: 0.25rem;
+    color: var(--text);
+    word-break: break-all;
+  }
+  .mc-creds-shown span {
+    display: inline-block;
+    min-width: 4.2rem;
+    color: var(--muted);
+    font-weight: 600;
+    margin-right: 0.35rem;
+  }
+  .mc-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.65; margin-bottom: 1.25rem; flex: 1; }
+  .mc-list { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; }
+  .mc-list li {
+    font-size: 0.75rem; color: var(--muted); font-weight: 500;
+    padding-left: 1rem; position: relative;
+  }
+  .mc-list li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--blue-light); font-size: 0.7rem;
+  }
+  .mc-highlight .mc-list li::before { color: var(--cyan); }
+
+  .mc-supply { border-color: rgba(34,211,238,0.2); }
+  .mc-supply::before { opacity: 0.5; background: linear-gradient(90deg, var(--cyan), var(--blue)); }
+
+  @media (max-width: 1300px) {
+    .modules-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 700px) {
+    .modules-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 460px) {
+    .modules-grid { grid-template-columns: 1fr; }
   }
 </style>
 
@@ -1705,7 +1845,7 @@
   <div class="ai-glow"></div>
   <div style="max-width:1200px; margin:0 auto 3rem; position:relative;">
     <span class="section-label">Pulse AI · Data-Driven</span>
-    <h2>Know your numbers.<br /><span class="gradient-text">Control your print shop.</span></h2>
+    <h2>See where you lose<br /><span class="gradient-text">time, paper and money.</span></h2>
     <p class="section-sub">Pulse AI watches every job, press and sheet in real time and tells you exactly where you're losing time, paper and money.</p>
   </div>
 
@@ -1714,22 +1854,22 @@
     <!-- LEFT: KPI tiles -->
     <div class="ai-kpis">
       <div class="ai-kpi fade-up">
-        <div class="ai-kpi-val green count" data-to="30" data-prefix="−" data-suffix="%">−30%</div>
+        <div class="ai-kpi-val green">Less waste</div>
         <div class="ai-kpi-key">Production waste</div>
         <p>AI flags misprints, overruns and make-ready loss before they hit the bin.</p>
       </div>
       <div class="ai-kpi fade-up">
-        <div class="ai-kpi-val cyan count" data-to="25" data-prefix="+" data-suffix="%">+25%</div>
+        <div class="ai-kpi-val cyan">More output</div>
         <div class="ai-kpi-key">Throughput</div>
         <p>Smart scheduling keeps every press busy and every job moving.</p>
       </div>
       <div class="ai-kpi fade-up">
-        <div class="ai-kpi-val blue count" data-to="98" data-suffix="%">98%</div>
+        <div class="ai-kpi-val blue">Hours ahead</div>
         <div class="ai-kpi-key">On-time delivery</div>
         <p>Deadline risk is predicted hours ahead, not discovered too late.</p>
       </div>
       <div class="ai-kpi fade-up">
-        <div class="ai-kpi-val amber count" data-to="2" data-suffix=" min">2 min</div>
+        <div class="ai-kpi-val amber">Minutes</div>
         <div class="ai-kpi-key">To send a quote</div>
         <p>Pricing built from your real costs, history and machine time.</p>
       </div>
@@ -1901,142 +2041,6 @@
   }
 </style>
 
-<!-- ── PROBLEM + FORM ── -->
-<section id="problem" style="background: var(--bg2); padding: 6rem 5%;">
-
-  <!-- Full-width heading -->
-  <div style="max-width:1200px; margin:0 auto 2.5rem;">
-    <span class="section-label">The Problem</span>
-    <h2 style="margin-bottom: 0.5rem;">Sound familiar?</h2>
-    <p class="section-sub">Most print shops run on spreadsheets, phone calls, and hope. Pulse fixes that.</p>
-  </div>
-
-  <div class="pf-layout">
-
-    <!-- LEFT: Problems 2x3 -->
-    <div class="pf-left">
-      <div class="pf-grid">
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><rect x="4" y="2" width="14" height="18" rx="2" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 7h6M8 11h6M8 15h4" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/></svg>
-          <h3>Lost job tickets</h3>
-          <p>Jobs fall through the cracks. Nobody knows where a file is or who approved the proof.</p>
-        </div>
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="11" cy="11" r="8" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 14s1-2 3-2 3 2 3 2" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/><circle cx="8.5" cy="9.5" r="1" fill="#7b93ff"/><circle cx="13.5" cy="9.5" r="1" fill="#7b93ff"/></svg>
-          <h3>Designer chaos</h3>
-          <p>Artwork across emails, Dropbox, and sticky notes. No audit trail on revisions.</p>
-        </div>
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><path d="M4 4h4l2 5-2.5 1.5A11 11 0 0011 14l1.5-2.5L18 14v4a1 1 0 01-1 1C8 19 3 14 3 5a1 1 0 011-1z" stroke="#7b93ff" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          <h3>No customer history</h3>
-          <p>A client calls back. No one knows what they ordered or what they were quoted.</p>
-        </div>
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="8" cy="7" r="3" stroke="#7b93ff" stroke-width="1.6"/><circle cx="14" cy="7" r="3" stroke="#22d3ee" stroke-width="1.6"/><path d="M2 19c0-3 2.7-5 6-5s6 2 6 5" stroke="#7b93ff" stroke-width="1.6" stroke-linecap="round"/><path d="M14 14c2.5 0 4 1.5 4 4" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <h3>HR done in Excel</h3>
-          <p>Shifts, time off, onboarding: all manual. One resignation away from losing everything.</p>
-        </div>
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><circle cx="11" cy="11" r="8" stroke="#7b93ff" stroke-width="1.6"/><path d="M8 11c0-2.5 1.5-4 3-4M14 11c0 2.5-1.5 4-3 4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/><path d="M7 11h8" stroke="#7b93ff" stroke-width="1.4"/></svg>
-          <h3>No broker storefront</h3>
-          <p>Resellers hand-write quotes. No branded presence, no automation, no professional look.</p>
-        </div>
-        <div class="pf-card fade-up">
-          <svg viewBox="0 0 22 22" fill="none" width="20" height="20"><rect x="2" y="6" width="8" height="6" rx="1.5" stroke="#7b93ff" stroke-width="1.6"/><rect x="12" y="10" width="8" height="6" rx="1.5" stroke="#22d3ee" stroke-width="1.6"/><path d="M10 9h2M10 13h2" stroke="#7b93ff" stroke-width="1.4" stroke-linecap="round"/></svg>
-          <h3>Five tools, zero sync</h3>
-          <p>Your team switches apps all day. Data is duplicated, stale, or simply missing.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- RIGHT: Form -->
-    <div class="pf-right fade-up" id="contact" style="scroll-margin-top: 90px;">
-      <div class="pf-form-box">
-        <span class="section-label" style="display:block; margin-bottom:0.5rem;">Get Started</span>
-        <h2 style="font-size:1.75rem; margin-bottom:0.5rem;">See Pulse in action.</h2>
-        <p style="color:var(--muted); font-size:0.88rem; margin-bottom:1.5rem;">Tell us about your print shop and we'll show you exactly how Pulse transforms your workflow, live, in 30 minutes.</p>
-        <form class="demo-form" onsubmit="handleSubmit(event)">
-          <div class="form-row">
-            <input class="form-input" type="text" name="name" placeholder="Your name" required />
-            <input class="form-input" type="email" name="email" placeholder="Work email" required />
-          </div>
-          <div class="form-row">
-            <input class="form-input" type="text" name="shop" placeholder="Print shop name" required />
-            <input class="form-input" type="tel" name="phone" placeholder="Phone number" required />
-          </div>
-          <select class="form-select" name="employees" required>
-            <option value="" disabled selected>How many employees?</option>
-            <option>1–5 employees</option>
-            <option>6–20 employees</option>
-            <option>21–50 employees</option>
-            <option>50+ employees</option>
-          </select>
-          <select class="form-select" name="module" required>
-            <option value="" disabled selected>Which module interests you most?</option>
-            <option>Pulse CRM</option>
-            <option>Workflow</option>
-            <option>Pulse Production</option>
-            <option>Pulse HR</option>
-            <option>Broker Websites</option>
-            <option>SupplyHUB</option>
-            <option>VendorHUB</option>
-            <option>White-Label Website</option>
-            <option>The full platform</option>
-          </select>
-          <button type="submit" class="btn-submit">Request My Free Demo →</button>
-          <p class="form-note">No commitment. We respond within one business day.</p>
-          <p id="form-error" class="form-note" style="display:none; color:#f87171;"></p>
-        </form>
-        <div id="form-success" style="display:none; padding:1.25rem; background: rgba(34,211,238,0.08); border: 1px solid rgba(34,211,238,0.25); border-radius:12px; color:var(--cyan); font-weight:600; margin-top:1rem; text-align:center;">
-          ✓ Request received! We'll be in touch within one business day.
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<style>
-  .pf-layout {
-    display: grid;
-    grid-template-columns: 1fr 420px;
-    gap: 4rem;
-    align-items: start;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .pf-left { padding-top: 0; }
-  .pf-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-  .pf-card {
-    background: var(--bg3); border: 1px solid var(--border);
-    border-radius: 12px; padding: 1.25rem;
-    transition: border-color 0.25s, transform 0.25s;
-  }
-  .pf-card:hover { border-color: rgba(79,110,247,0.35); transform: translateY(-2px); }
-  .pf-card svg { margin-bottom: 0.65rem; }
-  .pf-card h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.35rem; }
-  .pf-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
-  .pf-form-box {
-    background: var(--bg3); border: 1px solid rgba(79,110,247,0.2);
-    border-radius: 18px; padding: 2rem;
-    position: sticky; top: 90px;
-  }
-  .pf-right { align-self: start; margin-top: 0; }
-  @media (max-width: 1000px) {
-    .pf-layout { grid-template-columns: 1fr; }
-    .pf-form-box { position: static; }
-  }
-  @media (max-width: 600px) {
-    .pf-grid { grid-template-columns: 1fr; }
-  }
-</style>
-
-
-
 <!-- ── BEFORE / AFTER ── -->
 <section id="transformation" style="background: var(--bg); padding: 6rem 5%;">
   <div style="text-align:center; margin-bottom:3.5rem;">
@@ -2191,7 +2195,7 @@
   </div>
 
   <div style="text-align:center; margin-top:3.5rem;">
-    <a href="#modules" class="btn btn-primary btn-primary-lg">See How We Do It →</a>
+    <a href="#contact" class="btn btn-primary btn-primary-lg">Book a 30-Minute Demo →</a>
   </div>
 </section>
 
@@ -2314,6 +2318,52 @@
     .ba-arrow-line { display: none; }
     .ba-metrics { grid-template-columns: repeat(2, 1fr); }
   }
+</style>
+
+
+<!-- ── FAQ ── -->
+<section id="faq" style="background: var(--bg); padding: 6rem 5%;">
+  <div style="max-width:820px; margin:0 auto;">
+    <span class="section-label">Questions owners ask</span>
+    <h2 style="margin-bottom:2rem;">Before you book a demo.</h2>
+    <div class="faq-list">
+      <details class="faq-item fade-up">
+        <summary>Who is Pulse built for?</summary>
+        <p>Small and mid-size print shops, roughly 5 to 100 people: commercial, digital, sign and wide-format shops that have outgrown spreadsheets, email and phone calls but don't want a heavy enterprise system.</p>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>Do I have to use all 8 modules?</summary>
+        <p>No. Most shops start with quoting (CRM), artwork approvals and production tracking, then add HR, supplies and vendors when they're ready.</p>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>What does it cost?</summary>
+        <p>Pricing depends on your shop size and the modules you need. We'll walk you through the right plan during your demo.</p>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>Is this a real product or a concept?</summary>
+        <p>It's real. Pulse runs every job at Bazaar Printing, our own print shop in Los Angeles, from the first quote to pickup and shipping. The screens on this page are live screens from that shop.</p>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>Can I see it working in a real shop?</summary>
+        <p>Yes. Request a demo and tell us you'd like to visit. If you're in the Los Angeles area, you can see Pulse running on our shop floor in person.</p>
+      </details>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="#contact" class="btn btn-primary btn-primary-lg">Request a Demo</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq-list { display:flex; flex-direction:column; gap:0.75rem; }
+  .faq-item { background: var(--bg3); border:1px solid var(--border); border-radius:12px; padding:1.1rem 1.35rem; transition: border-color .2s; }
+  .faq-item[open] { border-color: rgba(79,110,247,0.35); }
+  .faq-item summary { cursor:pointer; font-weight:700; font-size:1rem; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+  .faq-item summary::-webkit-details-marker { display:none; }
+  .faq-item summary::after { content:'+'; color: var(--cyan); font-size:1.3rem; font-weight:500; transition: transform .2s; }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { color: var(--muted); font-size:0.9rem; line-height:1.65; margin-top:0.75rem; }
+  .sf-founders { color: var(--muted); font-size:0.85rem; margin-top:0.75rem; max-width:720px; opacity:.85; }
 </style>
 
 
