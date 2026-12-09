@@ -1527,6 +1527,13 @@
       <span><strong>Design workflow board</strong><small>Designer management from request to proof</small></span>
       <i class="sc-progress"></i>
     </button>
+    <button type="button" class="sc-tab" role="tab" aria-selected="false" aria-controls="sc-panel-2" id="sc-tab-2" data-index="2" tabindex="-1">
+      <span class="sc-tab-icon">
+        <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M3 20V10M9 20V4M15 20v-7M21 20V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span><strong>AI-powered CRM</strong><small>Revenue, pipeline and collections at a glance</small></span>
+      <i class="sc-progress"></i>
+    </button>
   </div>
 
   <div class="sc-stage">
@@ -1568,6 +1575,26 @@
         <div class="sc-point"><b>Kanban, table or list</b><span>Web, portal and broker orders in one board, viewed the way each person works.</span></div>
       </div>
     </div>
+
+    <!-- AI-powered CRM -->
+    <div class="sc-panel" role="tabpanel" id="sc-panel-2" aria-labelledby="sc-tab-2" hidden>
+      <div class="sc-browser">
+        <div class="sc-browser-bar">
+          <span class="sc-dots"><i></i><i></i><i></i></span>
+          <span class="sc-url">Pulse CRM · Dashboard</span>
+        </div>
+        <a href="screens/ai-crm-dashboard.jpg" target="_blank" rel="noopener" class="sc-shot" aria-label="Open the Pulse CRM dashboard screenshot full size">
+          <img src="screens/ai-crm-dashboard.jpg" alt="Pulse CRM dashboard showing booked revenue, payments collected, balance and quotes, a live order pipeline, collections and accounts receivable, activity history and a sales team leaderboard" width="2000" height="1106" loading="lazy" decoding="async" />
+          <span class="sc-scan"></span>
+        </a>
+      </div>
+      <div class="sc-points">
+        <div class="sc-point"><b>Revenue by channel</b><span>Booked revenue, payments and balance, split across website, portal and CRM orders.</span></div>
+        <div class="sc-point"><b>Live order pipeline</b><span>Every open order by stage: intake and approval, in production, fulfilled.</span></div>
+        <div class="sc-point"><b>Collections you can act on</b><span>Paid, partial, unpaid, on terms and overdue, with order counts behind each total.</span></div>
+        <div class="sc-point"><b>Sales team leaderboard</b><span>Quotes and quoted value per rep and SDR, plus quote-to-production conversion.</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1579,7 +1606,7 @@
   }
   .sc-head { max-width: 1200px; margin: 0 auto 2rem; position: relative; }
   .sc-tabs {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
     max-width: 1200px; margin: 0 auto 1.75rem; position: relative;
   }
   .sc-tab {
@@ -2546,6 +2573,7 @@
   const SC_ROTATE_MS = 8000;
   let scTimer = null;
   let scIndex = 0;
+  let scPicked = false;
   scTabList.style.setProperty('--sc-duration', SC_ROTATE_MS + 'ms');
 
   function showScreen(i, focus) {
@@ -2566,6 +2594,7 @@
     if (focus) scTabs[scIndex].focus();
   }
   function stopScreenRotation() {
+    scPicked = true;
     clearInterval(scTimer);
     scTimer = null;
     scTabList.classList.add('paused');
@@ -2581,6 +2610,7 @@
     new IntersectionObserver((entries, obs) => {
       if (!entries[0].isIntersecting) return;
       obs.disconnect();
+      if (scPicked) return;
       showScreen(0);
       scTimer = setInterval(() => showScreen(scIndex + 1), SC_ROTATE_MS);
     }, { threshold: 0.35 }).observe(document.getElementById('screens'));
